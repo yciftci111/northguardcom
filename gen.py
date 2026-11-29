@@ -35,7 +35,7 @@ def header(active):
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="index.html" aria-label="Northguard – home">
-      <img src="assets/img/shield.png" alt="" width="41" height="44">
+      <img src="assets/img/shield{'-' + active if active in ('inspection', 'materieel', 'mobility') else ''}.png" alt="" width="41" height="44">
       <span class="brand-name">Northguard<small>{"Group" if not active else DIVS[active]["name"]}</small></span>
     </a>
     <button class="menu-btn" aria-expanded="false" aria-controls="tabs">Menu</button>
