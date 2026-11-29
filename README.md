@@ -8,6 +8,8 @@ Statische website (HTML/CSS/JS) voor GitHub Pages. Geen server, database of buil
 |---|---|
 | `index.html` | Overzicht van de Northguard-bedrijven |
 | `services.html` | Northguard Services B.V. – detachering, uitzenden, projectondersteuning, facility management |
+| `flex.html` | Northguard Flex – industriële en facilitaire diensten, projectondersteuning, facility management, detacheren en uitzenden |
+| `safety.html` | Northguard Safety – uitlenen en werving & selectie van (brand)veiligheidspersoneel, beveiligingssystemen |
 | `inspection.html` | Northguard Inspection B.V. – keuringen, veiligheidskundig advies, trainingen, keuringsregister |
 | `materieel.html` | Northguard Materieel B.V. – verhuur en in- en verkoop van materialen voor bouw en industrie |
 | `mobility.html` | Northguard Mobility B.V. – verhuur van personenauto's en lichte bedrijfswagens |
@@ -50,7 +52,7 @@ Vervang `GEBRUIKERSNAAM` door de GitHub-gebruikers- of organisatienaam.
 Teksten pas je direct aan in de `.html`-bestanden (op GitHub: open het bestand en klik op het potloodje). Kop, menu en voettekst staan op elke pagina; pas die bij een wijziging op alle pagina's aan.
 
 Kleuren en vormgeving staan in `style.css` (bovenaan, onder `:root`). Elk bedrijf heeft een eigen accentkleur:
-Services goud, Inspection groen, Materieel oranje, Mobility blauw.
+Services goud, Flex paars, Safety rood, Inspection groen, Materieel oranje, Mobility blauw. Elk bedrijf heeft ook een eigen logo-variant (`shield-flex.png`, `shield-safety.png`, enz.).
 
 ## Foto's
 
